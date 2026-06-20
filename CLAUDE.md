@@ -421,4 +421,4 @@ NEXT_PUBLIC_APP_URL=https://kreavebrand.com
 ---
 
 ## Current Phase
-**Phase 1** — not started
+**Phase 2** — not started

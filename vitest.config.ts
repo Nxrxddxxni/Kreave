@@ -14,6 +14,9 @@ export default defineConfig({
   resolve: {
     alias: {
       "@": resolve(__dirname, "."),
+      // `server-only` throws when imported outside a React Server Component.
+      // Point it at the package's own no-op build for unit tests.
+      "server-only": resolve(__dirname, "node_modules/server-only/empty.js"),
     },
   },
 });
